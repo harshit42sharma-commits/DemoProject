@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 1.2em;
+        }
+        header {
+            background-color: rgb(9, 9, 119);
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            position:sticky;
+            top:0px;
+            display: flex;
+            justify-content: space-between;
+            align-items : center;
+        }       
+        nav ul {
+            list-style-type: none;          
+            display: flex;
+            justify-content: space-between;
+            align-items : center;
+            position: relative;           
+            gap: 8px;
+        }
+        nav ul li a {            
+            color: white;
+            text-decoration: none;
+            
+        }
+
+
+         .container{
+            display: flex;
+            justify-content: space-around;
+            
+            height:80vh;
+            
+        }
+
+
+        #explore-courses{
+            background-color: rgb(150, 137, 39);
+            text-decoration : none;
+            padding:15px;
+            width:200px;
+            color: white;
+            text-align: center;
+           
+        }
+        .box{
+            width : 40vw;
+            height:400px;           
+        }
+        .align-items{
+            display: flex;
+            flex-direction: column;
+            
+            justify-content: center;
+           
+        }
+
+
+        /*Courses*/
+        #courses {
+            background-color:  rgba(213, 220, 223, 0.5);
+            padding:  30px;
+        }
+        #courses> .container{
+            background-color:  rgba(213, 220, 223, 0.5);
+            padding: 30px 0;
+            margin: 30px 0;
+            height:40vh;
+        }
+        #courses h2{
+            margin: 0px;
+            text-align: center;
+            padding:30px;
+        }
+        #courses .container .inline-block{
+            background-color:white;
+            height:200px;
+            border-radius: 10px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin:10px;
+            width:25vw;
+            padding:10px 0;
+        }
+
+
+        /*Faculty*/
+        #faculty{
+            background-color: rgba(177, 204, 215, 0.5);
+            height: 87vh;
+        }
+        #faculty h2{
+            text-align: center;
+            padding:30px;
+            margin:0px;
+        }
+        #faculty .container{
+            display:flex;
+            justify-content: space-around;
+            padding: 30px;
+        }
+        #faculty .inline-block{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+            width: 30vw;
+            height:300px;
+            border-radius: 10px;
+            margin: 10px;
+        }
+        .circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #ccc;
+           
+        }
+        #image1 {
+            
+            background-image: url("https://www.sampoernauniversity.ac.id/storage/images/1747248075_DSCF9491_11zon.webp");
+            background-size: cover;
+            background-color:black;
+            margin: 30px;
+        }
+        #image2 {
+           
+            background-image: url("https://media.gettyimages.com/id/2189800037/photo/university-students-studying-and-discussing-standing-on-the-steps-of-the-campus.jpg?s=612x612&w=gi&k=20&c=v7EMpfnrNQFdQypQzSCZCW-GfJNKKQd_s9NppJgnLjA=");
+            background-size: cover;
+            background-color:black;
+            margin: 30px;
+        }
+        #image3 {
+           
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlEv7FoTXKzw6BZrkjYRHnW_1TIsc7HbV0Eyf_FNudQ1MxwbM_g5u_zugz&s=10");
+            background-color:black;
+            background-size: cover;
+           
+        }
+        #image4 {
+            width: 100px;
+            height: 100px;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOGFHazLZLwaX2ZqdHciDpSh3fK_poExREfFD5vrqOwiKcxrPk3GQ56YDb&s=10");
+            background-size: cover;
+            background-color:black;
+        }
+        #image5 {
+            width: 100px;
+            height: 100px;
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOGFHazLZLwaX2ZqdHciDpSh3fK_poExREfFD5vrqOwiKcxrPk3GQ56YDb&s=10");
+            background-size: cover;
+            background-color:black;
+        }
+
+        /*Events*/
+        #events{
+            background-color: white;
+            height: 70vh;
+        }
+        #events h2{
+            margin-top:60px;
+        }
+        #events .container{
+           display:flex;
+           justify-content: space-around;
+
+        }
+        #events .container .inlineblock{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px;
+            background-color: rgba(174, 203, 215, 0.5);
+            margin: 10px;
+            width: 30vw;
+            height: 200px;
+        }
+        #contact{
+            background-color: rgba(213, 220, 223, 0.5);
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        #contact a{
+            text-decoration: none;
+            color: rgb(3, 3, 41);
+            
+        }
+        footer {
+            background-color: rgb(9, 9, 119);
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            display: flex;
+            justify-content : space-between;
+            align-items: center;
+            position:relative;
+            bottom:0px;
+            height: 15vh;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div ><h2>ABC College</h2></div>
+        
+        <nav class="flex">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#faculty">Faculty</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        
+
+
+    </header>
+    <div id="home" class="container" style="background-color: rgb(13, 70, 88); color:white;" >
+        <div class="box align-items"  >
+            <h1>Welcome to ABC College</h1>
+            <p>ABC College is a premier institution dedicated to providing quality education and fostering innovation and research.</p>
+            <br/>
+            <a href="#courses" id="explore-courses" style="text-decoration: none;">Explore Courses</a> 
+        </div>
+
+        <div id="image1" class="box" ></div>
+    </div>
+
+
+    <div class="container" style="background-color: rgb(213, 220, 223); color:rgb(1, 2, 20);">
+        <div id="image2" class="box">
+
+        </div>
+        <div class="box align-items" id="about" >
+            <h2 id="about">About Our College</h2>
+            <p>ABC College was established in 1990 and has since been a hub for academic excellence. Our mission is to empower students with knowledge and skills to excel in their chosen fields.</p>
+            <p>We offer experienced faculty and state-of-the-art facilities to support student learning and development.</p>
+        </div>
+    </div>
+
+
+<section id="courses">
+    <h2>Our Popular Courses</h2>
+    <div class="container">
+        
+        
+        <div class="inline-block">
+            <h3>BCA</h3>
+            <p>Bachelor of Computer Applications</p>
+        </div>        
+        <div class="inline-block">
+            <h3>MCA</h3>
+            <p>Master of Computer Applications</p>
+        </div>
+        <div class="inline-block">
+            <h3>BBA</h3>
+            <p>Bachelor of Business Administration</p>
+        </div>
+        <div class="inline-block">
+            <h3>MBA</h3>
+            <p>Master of Business Administration</p>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="faculty">
+    <h2>Meet Our Faculty</h2>
+    <div class="container">
+        <div class="inline-block">
+            <div id="image3" class="circle"></div>
+            <h3>kartik </h3>
+            <p>Computer Science</p>
+        </div>
+        <div class="inline-block">
+            <div id="image4" class="circle"></div>
+            <h3>Priyash Verma</h3>
+            <p>Mathematics</p>
+        </div>
+        <div class="inline-block">
+            <div id="image5" class="circle"></div>
+            <h3>Aman Gupta</h3>
+            <p>Management</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="events">
+    <h2>Upcoming Events</h2>
+    <div class="container">
+       
+        <div class="inlineblock">
+            <h3>Tech Fest</h3>
+            <p>Joinn us for a technology and innovation event.</p>
+        </div>
+        <div class="inlineblock">
+            <h3>Annual Functions</h3>
+            <p>Celebrate talent, culture ,and achievements.</p>
+        </div>
+        <div class="inlineblock">
+            <h3>Sports Day</h3>
+            <p>Participate in exciting sports competitions.</p>
+        </div>
+    </div>
+ </section>    
+
+    <div class="container" id="contact">
+        <h2>Contact Us</h2>
+        <a href="mailto:info@abccollege.com">Email : info@abccollege.com</a>
+        <br/>
+        <a href="tel:+911234567890">Phone : +91 12345 67890</a>
+    </div>
+
+    <footer>
+        <div class="footer">&copy; 2026 ABC College. All rights reserved.</div>
+        <br/>
+        <div class="footer">Email: info@abccollege.com</div>
+    </footer>
+</body>
+</html>
